@@ -1,5 +1,8 @@
-const cap = require("./functions");
-
+const myFuntions = require("./functions");
 test("capital", () => {
-  expect(cap("wOrd")).toBe("O");
+  expect(myFuntions.cap("wOrd")).toBe("O");
+});
+
+test("reverse string", () => {
+  expect(myFuntions.reverseString("jay")).toBe("yaj");
 });

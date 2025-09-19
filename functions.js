@@ -3,7 +3,7 @@ function sum(a, b) {
 }
 //module.exports = sum;
 
-function cap(string) {
+function capital(string) {
   string = string.split("");
   for (let i = 0; i < string.length; i++) {
     if (string[i].toUpperCase() == string[i]) {
@@ -11,5 +11,14 @@ function cap(string) {
     }
   }
 }
-module.exports = cap;
-console.log(sum("woRd"));
+
+function reverseString(string) {
+  string = string.split("");
+  string.reverse();
+  string = string.join("");
+  return string;
+}
+module.exports = {
+  cap: capital,
+  reverseString: reverseString,
+};
