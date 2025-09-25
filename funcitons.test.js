@@ -6,3 +6,7 @@ test("capital", () => {
 test("reverse string", () => {
   expect(myFuntions.reverseString("jay")).toBe("yaj");
 });
+
+test("Calculator", () => {
+  expect(myFuntions.calulator(6, 7, "*")).toBe(42);
+});

@@ -18,7 +18,13 @@ function reverseString(string) {
   string = string.join("");
   return string;
 }
+
+function calulator(num1, num2, oper) {
+  return eval(`${num1}${oper}${num2}`);
+}
+
 module.exports = {
   cap: capital,
   reverseString: reverseString,
+  calulator: calulator,
 };
